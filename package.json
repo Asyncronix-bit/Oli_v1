@@ -1,0 +1,20 @@
+{
+  "name": "oli-app",
+  "version": "1.0.0",
+  "description": "Oli - turn documents into TLDRs and visuals using Groq (Llama)",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "chart.js": "^4.5.1",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "mammoth": "^1.7.2",
+    "mermaid": "^11.15.0",
+    "multer": "^2.0.0",
+    "pdf-parse": "^1.1.1"
+  }
+}
